@@ -18,7 +18,11 @@ def twosum_opt(list1, target):                  #The Optimized Version o(n)
             return (seen[complement], i)
         seen[num]=i
     return None
-
+print(twosum_opt([2, 7, 11, 15], 9))
+print(twosum_opt([2, 1, 9, 7], 9))
+print(twosum_opt([3, 3], 6))
+print(twosum_opt([1, 2, 3], 10))
+print(twosum_opt([3, 2, 4], 6))
     
 
         
